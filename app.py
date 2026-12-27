@@ -1,4 +1,4 @@
-"""HoloCalc 3D — next-generation AI scientific calculator (Streamlit, mobile-first).
+"""Super-Calculator — next-generation AI scientific calculator (Streamlit, mobile-first).
 
 The UI uses native Streamlit components, without JavaScript, third-party UI
 widgets or hidden/modified Streamlit controls. The only custom styling is the
@@ -21,7 +21,7 @@ from visualizations import (
 )
 
 st.set_page_config(
-    page_title="HoloCalc 3D · Next-Gen AI Scientific Calculator",
+    page_title="Super-Calculator · Next-Gen AI Scientific Calculator",
     page_icon="🧮",
     layout="centered",
     initial_sidebar_state="collapsed",
@@ -75,7 +75,7 @@ def render_figure(factory, key, camera=None, screen=False):
             )
 
 
-APP_NAME = "HoloCalc 3D"
+APP_NAME = "Super-Calculator"
 APP_TAGLINE = "Next-Gen AI Scientific"
 APP_VERSION = "3.0"
 BRAND_HTML = (

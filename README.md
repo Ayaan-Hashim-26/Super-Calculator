@@ -1,32 +1,24 @@
 <div align="center">
 
-# HoloCalc 3D
+# Super-Calculator
 
 ### The next-generation AI scientific calculator that fits in your pocket
 
 **Type a number. Watch maths come alive in 3D.**
 
-<img src="docs/screenshots/home.png" alt="HoloCalc 3D home screen" width="300">
+<img src="docs/screenshots/home.png" alt="Super-Calculator home screen" width="300">
 
 <br><br>
 
-<a href="https://holocalc-3d.streamlit.app/"><img src="https://img.shields.io/badge/%E2%96%B6%20Try%20it%20now-holocalc--3d.streamlit.app-22d3ee?style=for-the-badge&labelColor=0b1220" alt="Try HoloCalc 3D now"></a>
+<a href="https://super-calculator.streamlit.app/"><img src="https://img.shields.io/badge/%E2%96%B6%20Try%20it%20now-super--calculator.streamlit.app-22d3ee?style=for-the-badge&labelColor=0b1220" alt="Try Super-Calculator now"></a>
 
 </div>
 
 ## Put it on your phone in 30 seconds
 
-HoloCalc 3D is made to live on your phone's home screen like an app. There's nothing to download from an app store.
+Super-Calculator is made to live on your phone's home screen like an app. There's nothing to download from an app store.
 
-<table>
-  <tr>
-    <td align="center" width="200">
-      <img src="docs/screenshots/qr-holocalc-3d.png" alt="QR code for holocalc-3d.streamlit.app" width="170"><br>
-      <sub>Scan with your phone camera</sub>
-</td>
-    <td>
-
-**1. Open it.** Scan the QR code, or go to **[holocalc-3d.streamlit.app](https://holocalc-3d.streamlit.app/)** on your phone.
+**1. Open it.** Go to **[super-calculator.streamlit.app](https://super-calculator.streamlit.app/)** on your phone.
 
 **2. Add it to your home screen.**
 
@@ -34,23 +26,19 @@ HoloCalc 3D is made to live on your phone's home screen like an app. There's not
 - **Android (Chrome):** tap the menu <kbd>⋮</kbd> → **Add to Home screen** (or **Install app**) → **Add**.
 - **Samsung Internet:** tap <kbd>☰</kbd> → **Add page to** → **Home screen**.
 
-**3. Launch it.** Tap the new **HoloCalc 3D** icon on your home screen, just like any other app.
-
-</td>
-  </tr>
-</table>
+**3. Launch it.** Tap the new **Super-Calculator** icon on your home screen, just like any other app.
 
 > **Tips for the best experience**
 > - Hold your phone **upright (portrait)**; the calculator is designed for it.
 > - You need an **internet connection**, because the maths runs in the cloud.
 > - If the app has been idle for a while it may take a few seconds to wake up. If you see a "wake up" button, tap it and wait.
-> - Light or dark phone mode both work; HoloCalc 3D always uses its own black theme.
+> - Light or dark phone mode both work; Super-Calculator always uses its own black theme.
 
 ---
 
 ## Your calculator just levelled up
 
-Most school calculators show you a number, and that's it. **HoloCalc 3D** shows you *why*.
+Most school calculators show you a number, and that's it. **Super-Calculator** shows you *why*.
 
 It looks and feels like the classic calculator you already know, with chunky keys and a big `=` button. Its screen is a glowing holographic display, though, and it can draw **colourful 3D worlds** right where the digits used to be. Spin them with your finger, zoom in, change a number and watch the whole shape transform.
 
@@ -101,23 +89,32 @@ It was designed and built with the help of **AI coding agents**, and it's made f
 1. **Warm up:** type `sin(30)` and press `=`. You should get **0.5**.
 2. **Throw a ball:** tap **Physics**, then **Proj**. Type `30`, press `=`, then type `45` and press `=`. How far does it fly? Now try `60`°. Does it go further or higher?
 3. **Shape shifter:** tap **3D**, then **Ripple**. Type `2` and press `=`. Watch the waves grow. Spin it with your finger.
-4. **Challenge a friend:** which launch angle gives the longest range? Use HoloCalc 3D to prove it.
+4. **Challenge a friend:** which launch angle gives the longest range? Use Super-Calculator to prove it.
 
 ## Make it your own
 
-HoloCalc 3D is open for students to **remix with AI**. Want a new 3D shape, a colour theme or your favourite physics formula? Ask an AI coding agent to build it for you:
+Super-Calculator is open for students to **remix with AI**. Want a new 3D shape, a colour theme or your favourite physics formula? Ask an AI coding agent to build it for you:
 
 - **[EXTENDING.md](EXTENDING.md):** copy-and-paste prompts for your coding agent, made for students.
 - **[SKILLS.md](SKILLS.md):** the full technical guide for AI coding agents and developers, including how to run and deploy your own copy.
-- **[HoloCalc 3D — STEM tutoring laboratory](docs/HoloCalc_3D_STEM_Tutoring_Lab.ipynb):** a self-contained Jupyter notebook that teaches the maths and physics behind the calculator. Run it in Google Colab, no installation needed.
+- **[Super-Calculator — STEM tutoring laboratory](docs/Super_Calculator_STEM_Tutoring_Lab.ipynb):** a self-contained Jupyter notebook that teaches the maths and physics behind the calculator. Run it in Google Colab, no installation needed.
 
-**Live app:** [holocalc-3d.streamlit.app](https://holocalc-3d.streamlit.app/)
+**Live app:** [super-calculator.streamlit.app](https://super-calculator.streamlit.app/)
+
+## Deploy on Streamlit Community Cloud
+
+1. Push this repository to GitHub.
+2. Open [Streamlit Community Cloud](https://share.streamlit.io/) and choose **Create app**.
+3. Select the repository and branch, set **Main file path** to `app.py`, and deploy.
+4. Streamlit installs [requirements.txt](requirements.txt) and starts the app automatically. Replace or update the live-app URL above if Streamlit assigns a different subdomain.
+
+The repository URL shown as the live app assumes a Streamlit subdomain of `super-calculator`.
 
 ---
 
 <div align="center">
 
-**HoloCalc 3D** · Math · Physics · 3D · Built with Python and Streamlit for high-school STEM
+**Super-Calculator** · Math · Physics · 3D · Built with Python and Streamlit for high-school STEM
 
 <sub>A learning tool that uses simplified school models. Always check your units and assumptions.</sub>
 
