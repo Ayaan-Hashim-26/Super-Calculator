@@ -10,7 +10,7 @@
 
 <br><br>
 
-<a href="https://super-calculator.streamlit.app/"><img src="https://img.shields.io/badge/%E2%96%B6%20Try%20it%20now-super--calculator.streamlit.app-22d3ee?style=for-the-badge&labelColor=0b1220" alt="Try Super-Calculator now"></a>
+<a href="https://ayaans-super-calculator.streamlit.app/"><img src="https://img.shields.io/badge/%E2%96%B6%20Try%20it%20now-ayaans--super--calculator.streamlit.app-22d3ee?style=for-the-badge&labelColor=0b1220" alt="Try Super-Calculator now"></a>
 
 </div>
 
@@ -18,7 +18,7 @@
 
 Super-Calculator is made to live on your phone's home screen like an app. There's nothing to download from an app store.
 
-**1. Open it.** Go to **[super-calculator.streamlit.app](https://super-calculator.streamlit.app/)** on your phone.
+**1. Open it.** Go to **[ayaans-super-calculator.streamlit.app](https://ayaans-super-calculator.streamlit.app/)** on your phone.
 
 **2. Add it to your home screen.**
 
@@ -99,7 +99,7 @@ Super-Calculator is open for students to **remix with AI**. Want a new 3D shape,
 - **[SKILLS.md](SKILLS.md):** the full technical guide for AI coding agents and developers, including how to run and deploy your own copy.
 - **[Super-Calculator — STEM tutoring laboratory](docs/Super_Calculator_STEM_Tutoring_Lab.ipynb):** a self-contained Jupyter notebook that teaches the maths and physics behind the calculator. Run it in Google Colab, no installation needed.
 
-**Live app:** [super-calculator.streamlit.app](https://super-calculator.streamlit.app/)
+**Live app:** [ayaans-super-calculator.streamlit.app](https://ayaans-super-calculator.streamlit.app/)
 
 ## Deploy on Streamlit Community Cloud
 
@@ -108,7 +108,7 @@ Super-Calculator is open for students to **remix with AI**. Want a new 3D shape,
 3. Select the repository and branch, set **Main file path** to `app.py`, and deploy.
 4. Streamlit installs [requirements.txt](requirements.txt) and starts the app automatically. Replace or update the live-app URL above if Streamlit assigns a different subdomain.
 
-The repository URL shown as the live app assumes a Streamlit subdomain of `super-calculator`.
+The live app is hosted at `ayaans-super-calculator.streamlit.app`.
 
 ---
 
